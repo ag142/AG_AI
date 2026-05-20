@@ -1,0 +1,25 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# SQLite / database files
+*.sqlite3
+*.db
+
+# Chroma DB artifacts
+chroma_db/
+
+# VS Code settings
+.vscode/
+
+# Logs and runtime files
+*.log
+*.pid
+
+# OS files
+.DS_Store
+Thumbs.db
